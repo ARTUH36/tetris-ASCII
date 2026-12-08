@@ -12,3 +12,12 @@ Fonctionnalités:
 Oui, c'est également en style ASCII (avec des 0 et 1)
 <img width="620" height="641" alt="image" src="https://github.com/user-attachments/assets/5c2d79ac-2cc7-477e-84a4-efa1763ebddf" />
 
+## Comment compiler et jouer :
+
+Compilez le fichier source avec `g++` :
+
+```bash
+g++ tetris.cpp -o tetris
+./tetris
+```
+*(Sur Windows, lancez l'exécutable avec `tetris.exe`)*
